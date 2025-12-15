@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script
+      src="https://kit.fontawesome.com/fa62c117c7.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="styles.css" />
+    <title>Ridouan Sennan - Portfolio</title>
+  </head>
+  <body class="light" id="top">
+    <header class="header center" id="home">
+      <h3 class="link">
+        RS.
+      </h3>
+
+      <nav class="nav center">
+        <ul class="nav__list center">
+          <li class="nav__list-item">
+            <a class="link link--nav" href="#projects">Projets</a>
+          </li>
+          <li class="nav__list-item">
+            <a class="link link--nav" href="#skills">Compétences</a>
+          </li>
+          <li class="nav__list-item">
+            <a class="link link--nav" href="#contact">Contact</a>
+          </li>
+        </ul>
+
+        <button type="button" aria-label="toggle theme" class="btn btn--icon">
+          <i aria-hidden="true" id="btn-theme" class="fas fa-moon"></i>
+        </button>
+
+        <button
+          type="button"
+          aria-label="toggle navigation"
+          class="btn btn--icon nav__hamburger"
+        >
+          <i aria-hidden="true" class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- About -->
+      <div class="about center">
+        <p class="about__intro">Bonjour, Je suis</p>
+        <h1 class="about__name">Ridouan Sennan.</h1>
+        <h2 class="about__role">Développeur Web Junior.</h2>
+        <p class="about__desc">
+          Je suis passionné par la création d’applications web modernes. Après deux ans de formation en développement web, j’ai appris à utiliser différentes technologies et à comprendre le fonctionnement des applications web. Je souhaite continuer à apprendre et à participer à des projets pour mettre mes connaissances en pratique.
+        </p>
+
+        <div class="about__actions">
+          <div class="action__buttons">
+            <button class="btn btn--outline" onclick="window.open('./assets/RidouanSennan.pdf')">Télécharger mon CV</button>
+            <button class="btn btn--outline" onclick="location.href='#contact'">Contactez-moi</button>
+          </div>
+
+          <div class="social__links">
+            <a href="https://github.com/Redone0000" aria-label="GitHub" class="link link--icon">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/ridouansennan" aria-label="LinkedIn" class="link link--icon">
+              <i class="fab fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <section id="projects" class="section projects">
+        <h2 class="section__title">Mes Projets</h2>
+
+        <div class="projects__grid">
+          <div class="project">
+            <h3>Météo App</h3>
+            <img src="./assets/meteo-app.png" alt="Projet" style="width:100%; height:auto; object-fit:cover; object-position:top; border-radius:8px; margin-top: 25px;">
+            <p class="project__description">
+              Météo App est une application qui récupère en temps réel les informations météorologiques d’une ville via une API, et affiche la température et les conditions climatiques actuelles dans une interface simple.
+            </p>
+            <ul class="project__stack">
+              <li class="project__stack-item">React.js</li>
+              <li class="project__stack-item">HTML</li>
+              <li class="project__stack-item">CSS</li>
+            </ul>
+
+            <a
+              href="https://github.com/Redone0000/meteo-App-React.git"
+              aria-label="source code"
+              class="link link--icon"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i>
+            </a>
+          </div>
+
+          <div class="project">
+            <h3>Le Jardin Des Enfants</h3>
+            <img src="./assets/le-jardin-des-enfants.png" alt="Projet" style="width:100%; height:auto; object-fit:cover; object-position:top; border-radius:8px; margin-top: 25px;">
+            <p class="project__description">
+              Développement d’un site web pour une école maternelle avec espaces dédiés pour administrateurs, enseignants et parents, gestion des contenus, inscriptions et paiements en ligne.
+            </p>
+            <ul class="project__stack">
+              <li class="project__stack-item">Laravel</li>
+              <li class="project__stack-item">Bootstrap</li>
+              <li class="project__stack-item">AdminLte</li>
+              <li class="project__stack-item">Stripe</li>
+            </ul>
+
+            <a
+              href="https://github.com/Redone0000/le_jardin_des_enfants.git"
+              aria-label="source code"
+              class="link link--icon"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i>
+            </a>
+          </div>
+
+          <div class="project">
+            <h3>Déco Maison</h3>
+            <img src="./assets/deco-maison.png" alt="Projet" style="width:100%; height:auto; object-fit:cover; object-position:top; border-radius:8px; margin-top: 25px;">
+            <p class="project__description">
+              Deco-Maison est une page de présentation sur le thème de la décoration d’intérieur, conçue pour illustrer un style visuel simple et soigné.
+            </p>
+            <ul class="project__stack">
+              <li class="project__stack-item">HTML</li>
+              <li class="project__stack-item">CSS</li>
+              <li class="project__stack-item">Bootstrap</li>
+            </ul>
+
+            <a
+              href="https://github.com/Redone0000/Deco-Maison-html-css-bootstrap.git"
+              aria-label="source code"
+              class="link link--icon"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i>
+            </a>
+          </div>
+          <div class="project">
+            <h3>Todo App</h3>
+            <img src="./assets/todo-app.png" alt="Projet" style="width:100%; height:auto; object-fit:cover; object-position:top; border-radius:8px; margin-top: 25px;">
+            <p class="project__description">
+              Une application pour ajouter, suivre et organiser ses tâches quotidiennes. Permet de marquer les tâches terminées et de les gérer facilement.
+            </p>
+            <ul class="project__stack">
+              <li class="project__stack-item">React.js</li>
+              <li class="project__stack-item">Node.js</li>
+              <li class="project__stack-item">Express.js</li>
+              <li class="project__stack-item">MongoDb</li>
+            </ul>
+
+            <a
+              href="https://github.com"
+              aria-label="source code"
+              class="link link--icon"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i>
+            </a>
+          </div>
+
+          <div class="project">
+            <h3>Mon Portfolio</h3>
+            <img src="./assets/portfolio.png" alt="Projet" style="width:100%; height:auto; object-fit:cover; object-position:top; border-radius:8px; margin-top: 25px;">
+            <p class="project__description">
+              Site sur lequel vous êtes en ce moment, conçu pour présenter mes compétences et réalisations.
+            </p>
+            <ul class="project__stack">
+              <li class="project__stack-item">HTML</li>
+              <li class="project__stack-item">CSS</li>
+              <li class="project__stack-item">JavaScript</li>
+            </ul>
+
+            <a
+              href="https://github.com"
+              aria-label="source code"
+              class="link link--icon"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i>
+            </a>
+          </div>
+
+          <!-- <div class="project">
+            <h3>Project 3</h3>
+            <p class="project__description">
+              Ipsum accusamus ea excepturi aliquid eligendi amet. Explicabo
+              sapiente debitis labore sed ipsam Mollitia repellat illum quod
+              unde beatae Quis
+            </p>
+            <ul class="project__stack">
+              <li class="project__stack-item">SASS</li>
+              <li class="project__stack-item">TypeScript</li>
+              <li class="project__stack-item">React</li>
+            </ul>
+
+            <a
+              href="https://github.com"
+              aria-label="source code"
+              class="link link--icon"
+            >
+              <i aria-hidden="true" class="fab fa-github"></i>
+            </a>
+            <a
+              href="https://example.com"
+              aria-label="live preview"
+              class="link link--icon"
+            >
+              <i aria-hidden="true" class="fas fa-external-link-alt"></i>
+            </a>
+          </div> -->
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section skills" id="skills">
+        <h2 class="section__title">Mes Compétences</h2>
+        <ul class="skills__list">
+          <li class="skills__list-item btn btn--plain">HTML</li>
+          <li class="skills__list-item btn btn--plain">CSS</li>
+          <li class="skills__list-item btn btn--plain">Bootstrap</li>
+          <li class="skills__list-item btn btn--plain">JavaScript</li>
+          <li class="skills__list-item btn btn--plain">React.js</li>
+          <li class="skills__list-item btn btn--plain">Node.js</li>
+          <li class="skills__list-item btn btn--plain">Express.js</li>
+          <li class="skills__list-item btn btn--plain">Php</li>
+          <li class="skills__list-item btn btn--plain">Laravel</li>
+          <li class="skills__list-item btn btn--plain">MySql</li>
+          <li class="skills__list-item btn btn--plain">MongoDB</li>
+          <li class="skills__list-item btn btn--plain">WordPress</li>
+        </ul>
+      </section>
+
+      <!-- Contact -->
+      <section class="section contact center" id="contact">
+        <h2 class="section__title">Contact</h2>
+        <form action="https://formspree.io/f/meoywakz" method="POST">
+          <input type="text" name="name" placeholder="Nom" required>
+
+          <input type="email" name="email" placeholder="Email" required>
+
+          <textarea name="message" placeholder="Message" required></textarea>
+
+          <button type="submit">Envoyer</button>
+        </form>
+        <a href="mailto:ridouan.sen@outlook.com">
+          <span class="contact-item"><i class="fas fa-envelope"></i> ridouan.sen@outlook.com</span>
+        </a>
+        <span class="contact-item"><i class="fas fa-phone"></i> +32 493 81 07 85</span>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a
+        href="https://github.com/rjshkhr/cleanfolio-minimal"
+        class="link footer__link"
+      >
+        @2025 Ridouan Sennan
+      </a>
+    </footer>
+
+    <div class="scroll-container">
+      <div class="scroll-top">
+        <a aria-label="Scroll up" href="#top">
+          <i aria-hidden="true" class="fas fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
